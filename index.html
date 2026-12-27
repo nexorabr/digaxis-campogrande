@@ -1,0 +1,98 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Café Diga Xis | Aero Rancho, Campo Grande</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vin:#6e1b3a;--vin2:#4a1026;--ros:#f2b8c6;--cr:#fbf3ea;--ver:#3f6b3a;--ink:#2a1018;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font-family:'Instrument Sans',sans-serif;background:var(--cr);color:var(--ink);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:Fredoka,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+section,body>footer{padding:clamp(56px,9vw,110px) var(--pad)}
+.b{display:inline-block;background:var(--vin);color:var(--cr);padding:15px 26px;font-family:Fredoka;font-weight:500;font-size:18px;text-decoration:none;border-radius:4px}
+.b.ros{background:var(--ros);color:var(--vin2)}
+.top{background:var(--vin2);color:var(--cr);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic{aspect-ratio:4/3.4;overflow:hidden}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--pad) 56px}
+.top .tag{font-family:Fredoka;color:var(--ros);letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.top h1{font-size:clamp(42px,12vw,92px);margin:14px 0 18px}
+.top p{max-width:30em;margin-bottom:26px;font-size:19px}
+.top .row{display:flex;gap:14px;flex-wrap:wrap}
+.top .row a+a{margin-left:0}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:100vh;max-height:900px}.top .tx{align-self:center;padding:60px var(--pad)}.top .pic{aspect-ratio:auto;order:2;height:100%}}
+.faixa{background:var(--ros);color:var(--vin2);padding:22px var(--pad);display:flex;gap:18px 40px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-family:Fredoka;font-size:20px}
+.faixa b{font-size:34px;font-weight:700}
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,7vw,60px);margin-bottom:12px}
+.vit .lead{max-width:34em;margin-bottom:44px}
+.it{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-bottom:56px}
+.it .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.it .num{font-family:Fredoka;color:var(--vin);font-size:15px;letter-spacing:.14em}
+.it h3{font-size:clamp(32px,6vw,52px);margin:6px 0 12px;color:var(--vin)}
+.it p{margin-bottom:22px;max-width:28em}
+@media(min-width:800px){.it{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}.it.rev .pic{order:2}}
+.frase{background:var(--vin);color:var(--cr);text-align:center}
+.frase p{font-family:Fredoka;font-weight:500;font-size:clamp(30px,6.4vw,64px);line-height:1.12;max-width:16em;margin:0 auto}
+.frase small{display:block;margin-top:22px;color:var(--ros);letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.loja{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+.loja img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.loja .tx{align-self:center}.loja h2{font-size:clamp(34px,7vw,60px);margin-bottom:14px;color:var(--vin)}
+@media(min-width:800px){.loja{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.gal{background:var(--ver);color:var(--cr)}.gal h2{margin-bottom:28px}
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure img{width:100%;aspect-ratio:1/1;object-fit:cover}
+@media(min-width:800px){.gal .g{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.dep h2{margin-bottom:34px}.dep .l{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+blockquote{background:#fff;border-left:6px solid var(--vin);padding:26px}
+blockquote p{margin-bottom:12px}blockquote footer{padding:0;font-family:Fredoka;color:var(--vin);font-size:17px;margin-top:6px}
+@media(min-width:800px){.dep .l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ped{background:var(--vin2);color:var(--cr)}.ped h2{color:var(--ros)}
+form{max-width:640px;margin-top:22px}fieldset{border:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+legend{font-family:Fredoka;font-size:20px;margin-bottom:12px}
+fieldset label{display:flex;gap:10px;align-items:center;border:2px solid var(--ros);padding:14px;cursor:pointer;color:var(--cr)}
+label:has(input[type=checkbox]:checked){background:var(--ros);color:var(--vin2)}label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form>label{display:block;margin:22px 0 8px}
+input[type=text]{width:100%;padding:14px;font:inherit;border:2px solid var(--ros);background:#fff;color:var(--ink)}
+[data-msg]{margin:18px 0;background:rgba(255,255,255,.1);padding:14px;font-size:16px}
+form .b{background:var(--ros);color:var(--vin2)}
+.duv details{border-top:2px solid var(--vin);padding:18px 0}.duv details:last-child{border-bottom:2px solid var(--vin)}
+.duv summary{font-family:Fredoka;font-size:22px;cursor:pointer;color:var(--vin)}.duv p{margin-top:10px;max-width:36em}
+.hor{background:var(--ros);color:var(--vin2)}.hor .c{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.hor li{list-style:none;display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid rgba(74,16,38,.3);padding:10px 0}
+.hor ul{padding:0}.hor .b{margin-top:18px}
+@media(min-width:800px){.hor .c{grid-template-columns:repeat(2,minmax(0,1fr))}}
+body>footer{background:var(--vin2);color:var(--ros);text-align:center;padding-bottom:110px;font-size:15px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.v{transform:none}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="top"><div class="pic"><img src="img/choc-larga.jpg" alt="Chocolate quente com chantilly" width="1200" height="800"></div>
+<div class="tx"><span class="tag" data-abre="0">Cafeteria · Aero Rancho · Campo Grande</span>
+<h1 data-abre="1">O café que te faz sorrir.</h1>
+<p data-abre="2">Bolo de chocolate, chocolate quente com chantilly, folhado e soda gelada. Escolha e peça pelo WhatsApp.</p>
+<div class="row" data-abre="3" data-cta-topo><a data-btn class="b ros" href="#cardapio">Ver o que tem</a><a data-btn class="b" style="background:var(--cr);color:var(--vin2)" href="https://wa.me/5567993439867" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></header>
+<div class="faixa"><span><b>4,9</b> no Google</span><span>329 avaliações</span><span>R. da Divisão, 1754 · Aero Rancho</span></div>
+<section class="vit" id="cardapio"><h2>Escolha o seu</h2><p class="lead">Quatro pedidos para começar. Toque em um e a conversa já abre com o item escolhido.</p><article class="it " data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo de chocolate" loading="lazy"></div><div class="tx"><span class="num">01</span><h3>Bolo de chocolate</h3><p>Camada de chocolate, ganache e calda de caramelo. Para o café da tarde ou para dividir na mesa.</p><a data-btn class="b" href="https://wa.me/5567993439867?text=Oi%2C%20Caf%C3%A9%20Diga%20Xis%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate.%20Qual%20o%20valor%20e%20como%20retiro%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it rev" data-entra="foto"><div class="pic"><img src="img/choc.jpg" alt="Chocolate quente" loading="lazy"></div><div class="tx"><span class="num">02</span><h3>Chocolate quente</h3><p>Com chantilly por cima, servido na caneca de vidro. Para a tarde que pede colo.</p><a data-btn class="b" href="https://wa.me/5567993439867?text=Oi%2C%20Caf%C3%A9%20Diga%20Xis%21%20Vim%20pelo%20site%20e%20quero%20o%20chocolate%20quente.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it " data-entra="foto"><div class="pic"><img src="img/folhado.jpg" alt="Folhado quentinho" loading="lazy"></div><div class="tx"><span class="num">03</span><h3>Folhado quentinho</h3><p>Massa folhada com queijo derretido, no prato da casa. Para o primeiro café do dia.</p><a data-btn class="b" href="https://wa.me/5567993439867?text=Oi%2C%20Caf%C3%A9%20Diga%20Xis%21%20Vim%20pelo%20site%20e%20quero%20o%20folhado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it rev" data-entra="foto"><div class="pic"><img src="img/soda.jpg" alt="Soda rosa" loading="lazy"></div><div class="tx"><span class="num">04</span><h3>Soda rosa</h3><p>Soda com gelo no pote de vidro. Para o calor de Campo Grande.</p><a data-btn class="b" href="https://wa.me/5567993439867?text=Oi%2C%20Caf%C3%A9%20Diga%20Xis%21%20Vim%20pelo%20site%20e%20quero%20a%20soda%20rosa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></section>
+<section class="frase"><p data-palavras>Um café e um sorriso: é tudo o que a gente precisa.</p><small>Escrito na parede da casa</small></section>
+<section class="loja"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do Café Diga Xis" loading="lazy"></div></div><div class="tx"><h2>Passe por aqui</h2><p>A casa fica na Rua da Divisão, 1754, sala 04, no Jardim Aero Rancho. Dentro tem a parede de flores e o neon para a foto do café com a família ou com as amigas.</p><p style="margin-top:12px">Atendimento de terça a domingo, com pausa no começo da tarde de terça a sábado.</p></div></section>
+<section class="gal"><h2>Da casa</h2><div class="g"><figure><img src="img/fachada.jpg" alt="Fachada" loading="lazy"></figure><figure><img src="img/choc-det.jpg" alt="Chocolate quente" loading="lazy"></figure><figure><img src="img/parede.jpg" alt="Parede de flores" loading="lazy"></figure><figure><img src="img/bolo-det.jpg" alt="Bolo" loading="lazy"></figure><figure><img src="img/neon.jpg" alt="Neon da casa" loading="lazy"></figure><figure><img src="img/folhado-det.jpg" alt="Folhado" loading="lazy"></figure><figure><img src="img/soda-det.jpg" alt="Soda" loading="lazy"></figure><figure><img src="img/bolo-topo.jpg" alt="Bolo de chocolate" loading="lazy"></figure></div></section>
+<section class="dep"><h2>Quem deu 5 estrelas</h2><div class="l"><blockquote data-entra="sobe"><p>Já fui nas duas unidades, mas a do aero rancho tem o meu coração. O atendimento é impecável</p><footer>Bianca N., no Google</footer></blockquote><blockquote data-entra="sobe"><p>Ambiente aconchegante e atendimento impecável, pedimos capuccino e croissant recheado que vieram quentinhos e saborosos. Além disso, um elogio para o atendimento da Amanda e Yasmin, super educadas e carismáticas! Com certeza voltarei!</p><footer>Liliane F., no Google</footer></blockquote><blockquote data-entra="sobe"><p>Muito Aconchegante, ótimo lugar para desfrutar momentos especiais com a família com amigos, ótimo atendimento.<br>Recomendo</p><footer>Rita de Cássia S., no Google</footer></blockquote><blockquote data-entra="sobe"><p>Amei conhecer a Cafeteria Diga X! O ambiente é super aconchegante e instagramável, com uma decoração charmosa que torna a experiência ainda mais especial. Cada cantinho é perfeito para fotos!</p><p>Além disso, o café é delicioso, preparado com muito capricho, e os acompanhamentos, como doces e salgados, são incríveis. O atendimento também foi excelente, com uma equipe simpática e atenciosa.</p><p>Sem dúvida, um lugar que vale a pena visitar e voltar sempre. Super recomendo!</p><footer>Cristina O., no Google</footer></blockquote></div></section>
+<section class="ped" id="pedido"><h2>Monte o seu pedido</h2><p>Marque o que quer, escreva um detalhe se precisar e envie. A mensagem sai pronta no WhatsApp.</p>
+<form data-pedido="5567993439867" data-oi="Oi, Café Diga Xis! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como retiro?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label><label><input type="checkbox" value="chocolate quente">Chocolate quente</label><label><input type="checkbox" value="folhado">Folhado</label><label><input type="checkbox" value="soda rosa">Soda rosa</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para que horas, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Café Diga Xis! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="b" href="https://wa.me/5567993439867" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="duv"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido acima ou toque em um item da lista. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, a casa responde o valor de cada item.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sexta, das 7h30 às 12h e das 15h às 19h. Sábado, das 8h às 12h e das 15h às 18h. Domingo, das 8h às 12h. Segunda fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Rua da Divisão, 1754, sala 04, Jardim Aero Rancho, Campo Grande.</p></details></section>
+<section class="hor"><div class="c"><div><h2>Horário</h2><ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sexta</span><span>7h30–12h · 15h–19h</span></li><li><span>Sábado</span><span>8h–12h · 15h–18h</span></li><li><span>Domingo</span><span>8h–12h</span></li></ul></div>
+<div><h2>Endereço</h2><p>Rua da Divisão, 1754, sala 04<br>Jardim Aero Rancho, Campo Grande, MS<br>CEP 79083-600</p><a data-btn class="b" href="https://wa.me/5567993439867" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section>
+<footer>Café Diga Xis · Unidade Aero Rancho</footer>
+<a data-btn class="b fixo" id="fx" href="https://wa.me/5567993439867?text=Oi%2C%20Caf%C3%A9%20Diga%20Xis%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('v',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
